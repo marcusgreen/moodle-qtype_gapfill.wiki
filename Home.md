@@ -26,7 +26,7 @@ then.
 My history of responding to questions and feedback can be viewed in the
 comments section of the Gapfill plugin (and also in the comments on the
 Google Adsense block going back to November 2011). Most questions have
-been responded to within 24 hours.<br>
+been responded to within 24 hours and frequently more quickly<br>
 </p>
 <p>The Gapfill question type is written using the standard Moodle
 programming
