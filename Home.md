@@ -50,7 +50,8 @@ Gapfill question type.&nbsp;
 target="_blank">https://moodle.org/mod/forum/discuss.php?d=203802</a>.
 The question type has now been downloaded over 11,000 times.</p>
 <p>Prior to working with Moodle I was the author and co-author of
-several books about the Certified Java Programmers exam (<a
+several books about the Certified Java Programmers exam and many hundreds of mock exam 
+questions (<a
 href="http://www.jchq.net" target="_blank">http://www.jchq.net</a>).&nbsp;
 As part of this I developed three different quiz engines, one using
 Java Applets, one using Java Servlets and one using PHP. The first
