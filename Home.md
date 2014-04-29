@@ -2,7 +2,6 @@
 <head>
 <meta content="text/html; charset=ISO-8859-1"
 http-equiv="content-type">
-<title>Gapfill Question Type Support</title>
 <style type="text/css">
 p, h2 {
 font-family: Arial,Helvetica,sans-serif;
