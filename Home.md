@@ -49,7 +49,7 @@ Gapfill question type.&nbsp;
 target="_blank">https://moodle.org/mod/forum/discuss.php?d=203802</a>.
 The question type has now been downloaded over 11,000 times.</p>
 <h2>My Background</h2>
-<p>I have a first degree in Social Science, a Post Graduate Diploma in IT and I am a qualified teacher with 12 years experience in the post compulstory sector</p> 
+<p>I have a first degree in Social Science, a Post Graduate Diploma in IT and I am a qualified teacher with 12 years experience in the post compulsory sector</p> 
 <p>Prior to working with Moodle I was the author and co-author of
 several books about the Certified Java Programmers exam and many hundreds of mock exam 
 questions (<a
