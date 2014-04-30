@@ -33,8 +33,7 @@ programming
 interface and in the event of my being unable to continue support the
 program any competent programmer would be able to update to any
 forseeable Moodle update at a relatively minor cost.</p>
-<h2>Background to the plugin<br>
-</h2>
+<h2>Background to the plugin</h2>
 <p>Gapfill was developed entirely in my own time and is not dependent
 on any third party finance or the nature of my employment. I have been
 contributing to the Moodle discussion forums since
@@ -49,6 +48,8 @@ Gapfill question type.&nbsp;
 <a href="https://moodle.org/mod/forum/discuss.php?d=203802"
 target="_blank">https://moodle.org/mod/forum/discuss.php?d=203802</a>.
 The question type has now been downloaded over 11,000 times.</p>
+<h2>My Background</h2>
+<p>I have a first degree in Social Science, a Post Graduate Diploma in IT and I am a qualified teacher with 12 years experience in the post compulstory sector</p> 
 <p>Prior to working with Moodle I was the author and co-author of
 several books about the Certified Java Programmers exam and many hundreds of mock exam 
 questions (<a
@@ -59,9 +60,5 @@ version was made publicly available in the year 2000 and received&nbsp;
 a significant amount of traffic. My subsequent work informed my
 development of the Gapfill question type.<br>
 </p>
-<p><br>
-</p>
-<br>
-<br>
 </body>
 </html>
