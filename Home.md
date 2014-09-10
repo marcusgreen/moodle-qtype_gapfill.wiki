@@ -15,7 +15,9 @@ font-family: Arial,Helvetica,sans-serif;
 questions&nbsp; for over 14 years.(since before Moodle was
 released).&nbsp;Version 1.0 of the Gapfill question type was
 released in October 2012 and the most recent version (1.4 was released
-in January 2014). Each version has been updated to work with the latest
+in January 2014). The user documentation is here
+https://docs.moodle.org/27/en/Gapfill_question_type.
+Each version has been updated to work with the latest
 version of Moodle either before the Moodle release or within weeks of
 the Moodle release. The current version has been extensively tested
 with Moodle 2.7 since that code was in alpha release.&nbsp; Moodle 2.7
