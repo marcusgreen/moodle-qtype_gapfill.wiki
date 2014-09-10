@@ -24,7 +24,7 @@ with Moodle 2.7 since that code was in alpha release.&nbsp; Moodle 2.7
 is due
 to be a LTS version (Long Term Support)&nbsp; until June 2017 meaning
 Gapfill is guaranteed to support a current version of Moodle until
-then.
+then. The code has been tested with alpha versions of Moodle 2.8 since work started on that branch.
 My history of responding to questions and feedback can be viewed in the
 comments section of the Gapfill plugin (and also in the comments on the
 Google Adsense block going back to November 2011). Most questions have
