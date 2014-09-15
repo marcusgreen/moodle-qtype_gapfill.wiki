@@ -1,4 +1,4 @@
-This version has two significant new feature is the double knot or !! and the fixedgapsize. The use of !! indicates that a gap can be left empty and considered a correct response.
+This version has two significant new feature, the double knot or !! and the fixedgapsize. The use of !! indicates that a gap can be left empty and considered a correct response.
 
 This is of particular use with the | or operator where one or more answers or a blank will be considered correct e.g. [cat|dog|!!].
 
