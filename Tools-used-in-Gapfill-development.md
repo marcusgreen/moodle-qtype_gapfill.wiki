@@ -1,5 +1,5 @@
 ## Operating Systems
-I develop under Windows 7 with XAMPP, an implementation of the Apache, MySQL and PHP stack. I upload to shared hosting which uses Linux for wider testing.
+I develop under Windows 8.1 with XAMPP, an implementation of the Apache, MySQL and PHP stack. I upload to shared hosting which uses Linux for wider testing.
 
 ## IDE
 I use Netbeans in PHP mode for most development and occasionally use Notepad++
