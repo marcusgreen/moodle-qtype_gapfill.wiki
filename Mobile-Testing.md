@@ -185,4 +185,4 @@
 <td style="border-top:none;border-bottom:1px solid #000000;border-left:1px solid #000000;border-right:1px solid #000000;padding-top:0in;padding-bottom:.04in;padding-left:.04in;padding-right:.04in;" width="25%">
 <p style="background:#ffff00;">For both pen and finger, have to manually open keyboard/handwriting area.</p>
 </td>
-</tr></tbody></table><p 
+</tr></tbody></table>
