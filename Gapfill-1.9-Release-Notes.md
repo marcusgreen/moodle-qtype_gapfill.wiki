@@ -1,5 +1,3 @@
-##Version 1.9 of the Moodle Gapfill question type contributed by Marcus Green
-
 In the admin interface there is now a link for importing the sample questions into a course.
 This is a convenience way of doing a standard XML file question import.
 
