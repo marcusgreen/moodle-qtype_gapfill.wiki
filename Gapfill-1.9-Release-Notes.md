@@ -9,5 +9,3 @@ Mariapaola Cirelli, Ellen Spertus and others
 
 Fixed issue where in interactive mode an incorrect answer would show empty braces (typically [])
 where the answer in braces would have been shown in other modes.
-Status API Training Shop Blog About
-© 2016 GitHub, Inc. Terms Privacy Security Contact Help
