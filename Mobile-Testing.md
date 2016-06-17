@@ -1,3 +1,4 @@
+Copied from https://moodle.org/mod/forum/discuss.php?d=251406#p1092014
 <p style="margin-bottom:0in;">Gap Fill question v1.4 (2006082512) testing on Moodle 2.6+ (Build 20140110).</p>
 <table style="width:100%;" cellspacing="0" cellpadding="4"><colgroup><col width="64*"><col width="64*"><col width="64*"><col width="64*"></colgroup><tbody><tr valign="top"><td style="border-top:1px solid #000000;border-bottom:1px solid #000000;border-left:1px solid #000000;border-right:none;padding-top:.04in;padding-bottom:.04in;padding-left:.04in;padding-right:0in;" width="25%">
 <p>Device</p>
