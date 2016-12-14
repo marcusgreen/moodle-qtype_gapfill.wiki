@@ -1,3 +1,9 @@
+I have no current plans to develop a version of this plugin for the Moodle mobile application. I investigated what is required to develop for the mobile app and you can see the discussion here.
+https://moodle.org/mod/forum/discuss.php?d=334322
+The two main barriers to me are learning the new technologies and the fact that it effectively means maintaining two code bases (or perhaps 1 and a half as I assume the mobile version does not include question creation/editing code). If anyone would like to fund the development of an app version I would consider offers.
+
+I test every new version with mobile browsers as extensively as I can, concentrating on mainstream iOS and Android. The following posting shows some extensive testing performed during 2014. The reported absence of the down arrow with dropdowns has been fixed since then. 
+
 Copied from https://moodle.org/mod/forum/discuss.php?d=251406#p1092014
 <p style="margin-bottom:0in;">Gap Fill question v1.4 (2006082512) testing on Moodle 2.6+ (Build 20140110).</p>
 <table style="width:100%;" cellspacing="0" cellpadding="4"><colgroup><col width="64*"><col width="64*"><col width="64*"><col width="64*"></colgroup><tbody><tr valign="top"><td style="border-top:1px solid #000000;border-bottom:1px solid #000000;border-left:1px solid #000000;border-right:none;padding-top:.04in;padding-bottom:.04in;padding-left:.04in;padding-right:0in;" width="25%">
