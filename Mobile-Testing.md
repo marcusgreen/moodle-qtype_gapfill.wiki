@@ -1,8 +1,6 @@
-I have no current plans to develop a version of this plugin for the Moodle mobile application. I investigated what is required to develop for the mobile app and you can see the discussion here.
-https://moodle.org/mod/forum/discuss.php?d=334322
-The two main barriers to me are learning the new technologies and the fact that it effectively means maintaining two code bases (or perhaps 1 and a half as I assume the mobile version does not include question creation/editing code). If anyone would like to fund the development of an app version I would consider offers.
+As of Version 1.93 released in February 2017 the Gapfill question type supports the Moodle mobile app. This works in a similar way to the core ddwtos question type using a click to select and click to paste approach rather than drag and drop. Mobile support is included with the standard distribution and requires no additional configuration if your Moodle site is configured to support the app.
 
-I test every new version with mobile browsers as extensively as I can, concentrating on mainstream iOS and Android. The following posting shows some extensive testing performed during 2014. The reported absence of the down arrow with dropdowns has been fixed since then. 
+For mobile browsers (rather than the app) I test every new version with mobile browsers as extensively as I can, concentrating on mainstream iOS and Android. The following posting shows some extensive testing performed during 2014. The reported absence of the down arrow with dropdowns has been fixed since then. 
 
 Copied from https://moodle.org/mod/forum/discuss.php?d=251406#p1092014
 <p style="margin-bottom:0in;">Gap Fill question v1.4 (2006082512) testing on Moodle 2.6+ (Build 20140110).</p>
