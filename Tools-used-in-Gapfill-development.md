@@ -2,7 +2,7 @@
 I develop under Windows 8.1 with XAMPP, an implementation of the Apache, MySQL and PHP stack. I upload to shared hosting which uses Linux for wider testing.
 
 ## IDE
-I use Netbeans in PHP mode for most development and occasionally use Notepad++
+I use Netbeans in PHP mode for most development and occasionally use Notepad++. I use the xdebug tools for debugging.
 
 ## Testing
 My main browsers are Firefox and Chrome and towards the end of developing each version I run it through MS IE.
