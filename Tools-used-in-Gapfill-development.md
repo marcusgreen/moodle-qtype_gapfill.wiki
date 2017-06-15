@@ -11,4 +11,4 @@ My main browsers are Firefox and Chrome and towards the end of developing each v
 In addition to the default MySQL which ships with XAMPP I test with PostGres for Windows and MS SQL Server. I do not currently test against Oracle but I have worked hard to ensure that all database related code uses the standard Moodle SQL API to ensure compatibility across databases.
 
 ## Automated Unit Testing
-I use PHPUnit (the Moodle standard) to run automated testing and have approximatly 150 tests at the moment. I have a suite of Behat tests which test both in question preview and questions in a quiz situations.
+I use PHPUnit (the Moodle standard) to run automated testing and have approximately 150 tests at the moment. I have a suite of Behat tests which test both in question preview and questions in a quiz situations.
