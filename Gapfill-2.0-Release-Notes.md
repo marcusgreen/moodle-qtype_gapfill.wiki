@@ -1,1 +1,3 @@
-### 
+Gapfill version 2.0 introduces per gap feedback. This allows a teacher to set up feedback for each gap based on if the response was correct or incorrect. The question editing form has a new Edit Settings button under the questiontext field. When this is clicked the background of the questiontext field turns dark and modification of the text is disabled. Clicking on text that is delimited to become a gap will pop up an editing form with fields for correct and incorrect response. 
+
+This feedback will be displayed inline with the text once user has completed answering the question. A future release may add the ability to give feedback according to what answer the students have given.
