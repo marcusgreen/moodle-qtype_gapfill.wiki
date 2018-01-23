@@ -1,7 +1,7 @@
 ### Version 1.97 of the Moodle Gapfill question type Feb 2018
-Letter hints new feature, only works when Interactive with multiple tries behaviour is used. An new checkbox in the question creation form toggles letterhints mode. This takes effect when an interactive question behaviour is selected. There is a global checkbox setting for letterhints. If this is on, when a new question is created hints will be inserted into the first and second boxes under multiple tries block. Then when a student gives an incorrect response they will be given incrementing letters from the correct answer when they press try again.
+Letter hints new feature, only works when Interactive with multiple tries behaviour is used. An new checkbox in the question creation form toggles letterhints mode. This takes effect when an interactive question behaviour is selected. There is a global checkbox setting for letterhints. If this is on, when a new question is created hints will be inserted into the first and second boxes under multiple tries block. If it is toggled on with an existing question the hints will have to be added by hand in the multiple tries section. Then when a student gives an incorrect response they will be given incrementing letters from the correct answer when they press try again. Thanks to Elton LaClare for the idea for this and to Sojo University Japan http://www.sojo-u.ac.jp/en where he works for funding.
 
-Bug fix that broke the display of the quiz menu when optionsaftertext was selected but gapfill mode was selected. That does not make sense as a usable combination but it was easy to have it set without noticing.
+Bug fix that broke the display of the quiz menu when optionsaftertext was selected but gapfill mode was selected. Thanks to Lizardo Flores for reporting this.
 
 ### Version 1.96 of the Moodle Gapfill question type Oct 2017
 Per gap feedback. This is a significant new feature and allows the creation of feedback that is
