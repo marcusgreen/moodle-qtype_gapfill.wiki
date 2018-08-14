@@ -1,5 +1,7 @@
 Two plugins that have been modified to support the 3.5 mobile app are
 
+https://docs.moodle.org/dev/Setting_up_your_development_environment_for_Moodle_Mobile_2
+
 https://moodle.org/plugins/mod_choicegroup
 and
 https://github.com/jleyva/moodle-mod_certificate/tree/MOBILE-2363
