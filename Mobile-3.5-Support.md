@@ -1,4 +1,4 @@
-https://github.com/moodlehq/moodlemobile2
+https://github.com/moodlehq/moodlemobile2/tree/v3.5.0
 
 https://docs.moodle.org/dev/Mobile_support_for_plugins
 
