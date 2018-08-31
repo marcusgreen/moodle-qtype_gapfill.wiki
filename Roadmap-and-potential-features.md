@@ -8,7 +8,7 @@ It would be nice if when a draggable was dropped it was removed from the candida
 
 My approach would be to add a new checkbox in the more options section of the question editing form called something like 'Single use draggables". This would require modification of the backup code to ensure that this setting was stored and restored in backups.
 
-Then modify the file dragdrop.js. When an option is clicked and dragged into a gap, the code would check if the gap contained the text of any existing draggables and if it did that draggable would be re-instated/made visible. Then the newly dropped draggable would be made invisible. This process would have to be implemented for the mobile app code as well. It would require at least one new behat test, but not necessarily require a phpunit test.
+Then modify the file dragdrop.js. When an option is clicked and dragged into a gap, the code would check if the gap contained the text of any existing draggables and if it did that draggable would be re-instated/made visible. Then the newly dropped draggable would be made invisible. This process would have to be implemented for the mobile app code as well. It would require at least one new behat test, but not necessarily require a phpunit test. The behat test would check that options disappear when dragged into a gap, that any existing fillings are re-instated as draggables if a new item is dropped and that the draggables are populated correctly if the users scrolls forward and backwards between questions in a quiz.
  
 ##  disregard spaces/whitespace
 It might be good to have an option to disregard spaces so that with multi word answers accidentally adding spaces would not matter.
