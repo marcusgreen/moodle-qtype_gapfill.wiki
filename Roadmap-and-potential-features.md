@@ -4,7 +4,7 @@ If there are any features that would be valuable to you consider approaching me 
 Most users will not use regular expressions. It might be a good idea to show a warning when saving with regular expressions to prevent accidental use.
 
 ##  Use once draggables
-It would be nice if when a draggable was dropped it was removed from the candidates. I did consider this early in the development but decided to prioritise other features. I have had at least two requests for this but I am unlikely to be able to work on it until around mid 2019 at the earliest unless I get funding to work on it as part of my day job for Titus Learning. I estimate the total time to complete at around 3 days. To quote from one person requesting this "and only allowing an answer to be used once would help students make sure they have placed all the items."
+It would be nice if when a draggable was dropped it was removed from the candidates. I did consider this early in the development but decided to prioritise other features. I have had at least two requests for this but I am unlikely to be able to work on it until around mid 2019 at the earliest unless I get funding to work on it as part of my day job for Titus Learning (http://www.tituslearning.com). I estimate the total time to complete at around 3 days. To quote from one person requesting this "and only allowing an answer to be used once would help students make sure they have placed all the items."
 
 My approach would be to add a new checkbox in the more options section of the question editing form called something like 'Single use draggables". This would require modification of the backup code to ensure that this setting was stored and restored in backups.
 
