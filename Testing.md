@@ -1,0 +1,1 @@
+vendor/bin/behat --config /Applications/MAMP/htdocs/moodle/behatdata/behatrun/behat/behat.yml --tags=@qtype_gapfill_basic
