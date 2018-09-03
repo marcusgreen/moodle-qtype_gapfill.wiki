@@ -19,3 +19,6 @@ https://github.com/jleyva/moodle-mod_certificate/tree/MOBILE-2363
 
 
 https://docs.moodle.org/dev/index.php?title=Mobile_support_for_plugins&oldid=54590
+
+Another plugin with mobile support being developed.
+https://github.com/tigusigalpa/moodle-mod_questionnaire/commit/467a15c14dab4419982d77520906a1753277de93
