@@ -1,3 +1,10 @@
+The branch of the gapfill question type where I developed the mdl35 mobile code for the app
+(with huge amounts of help from Dani Palou from Moodle HQ)
+
+https://github.com/marcusgreen/moodle-qtype_gapfill/tree/gapfill_35_mobile
+
+### Some other links for mobile dev
+
 https://github.com/moodlehq/moodlemobile2/tree/v3.5.0
 
 https://docs.moodle.org/dev/Mobile_support_for_plugins
