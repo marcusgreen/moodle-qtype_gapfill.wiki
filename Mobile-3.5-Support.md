@@ -4,6 +4,12 @@ The branch of the gapfill question type where I developed the mdl35 mobile code 
 https://github.com/marcusgreen/moodle-qtype_gapfill/tree/gapfill_35_mobile
 This code is being merged with the master branch prior to the next release to the moodle.org plugins database. The release version will probably be 1.973
 
+## Plugins that currently work with mdl35 mobile app
+
+https://moodle.org/plugins/mod_choicegroup
+and
+https://github.com/jleyva/moodle-mod_certificate/tree/MOBILE-2363
+
 ### Some other links for mobile dev
 
 https://github.com/moodlehq/moodlemobile2/tree/v3.5.0
@@ -14,9 +20,6 @@ Two plugins that have been modified to support the 3.5 mobile app are
 
 https://docs.moodle.org/dev/Setting_up_your_development_environment_for_Moodle_Mobile_2
 
-https://moodle.org/plugins/mod_choicegroup
-and
-https://github.com/jleyva/moodle-mod_certificate/tree/MOBILE-2363
 
 
 https://docs.moodle.org/dev/index.php?title=Mobile_support_for_plugins&oldid=54590
