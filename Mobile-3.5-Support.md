@@ -2,6 +2,7 @@ The branch of the gapfill question type where I developed the mdl35 mobile code 
 (with huge amounts of help from Dani Palou from Moodle HQ)
 
 https://github.com/marcusgreen/moodle-qtype_gapfill/tree/gapfill_35_mobile
+This code is being merged with the master branch prior to the next release to the moodle.org plugins database. The release version will probably be 1.973
 
 ### Some other links for mobile dev
 
