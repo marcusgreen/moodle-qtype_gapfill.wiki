@@ -6,9 +6,8 @@ This code is being merged with the master branch prior to the next release to th
 
 ## Plugins that currently work with mdl35 mobile app
 
-https://moodle.org/plugins/mod_choicegroup
-and
-https://github.com/jleyva/moodle-mod_certificate/tree/MOBILE-2363
+* https://moodle.org/plugins/mod_choicegroup
+* https://github.com/jleyva/moodle-mod_certificate/tree/MOBILE-2363
 
 ### Some other links for mobile dev
 
