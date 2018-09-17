@@ -11,6 +11,8 @@ https://mobileapp.moodledemo.net/
 
 * https://moodle.org/plugins/mod_choicegroup
 * https://github.com/jleyva/moodle-mod_certificate/tree/MOBILE-2363
+* https://github.com/markn86/moodle-mod_customcert
+
 
 ### Some other links for mobile dev
 
