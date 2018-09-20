@@ -10,8 +10,10 @@ https://mobileapp.moodledemo.net/
 ## Plugins that currently work with mdl35 mobile app
 
 * https://moodle.org/plugins/mod_choicegroup
+* https://github.com/danmarsden/moodle-mod_attendance/tree/master
 * https://github.com/jleyva/moodle-mod_certificate/tree/MOBILE-2363
 * https://github.com/markn86/moodle-mod_customcert
+
 
 
 ### Some other links for mobile dev
