@@ -2,7 +2,7 @@ The branch of the gapfill question type where I developed the mdl35 mobile code 
 (with huge amounts of help from Dani Palou from Moodle HQ).
 
 Create a new file db/mobile.php
-`defined('MOODLE_INTERNAL') || die();
+````defined('MOODLE_INTERNAL') || die();
 global $CFG;
 $addons = array(
     "qtype_gapfill" => array(
@@ -30,7 +30,7 @@ $addons = array(
         ),
     )
 );
-`
+````
 
 Announcement of the new way of doing things.
 https://docs.moodle.org/dev/Mobile_support_for_plugins
