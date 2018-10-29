@@ -1,5 +1,36 @@
 The branch of the gapfill question type where I developed the mdl35 mobile code for the app
-(with huge amounts of help from Dani Palou from Moodle HQ)
+(with huge amounts of help from Dani Palou from Moodle HQ).
+
+Create a new file db/mobile.php
+`defined('MOODLE_INTERNAL') || die();
+global $CFG;
+$addons = array(
+    "qtype_gapfill" => array(
+        "handlers" => array( // Different places where the add-on will display content.
+            'gapfill' => array( // Handler unique name (can be anything).
+                'displaydata' => array(
+                    'title' => 'Gapfill Question',
+                    'icon' => '/question/type/gapfill/pix/icon.gif',
+                    'class' => '',
+                ),
+                'delegate' => 'CoreQuestionDelegate', // Delegate (where to display the link to the add-on).
+                'method' => 'mobile_get_gapfill',
+                'offlinefunctions' => array(
+                    'mobile_get_gapfill' => array(),
+                    'mobile_get_gapfill' => array(),
+                ), // Function needs caching for offline.
+               'styles' => array(
+                    'url' => '/question/type/gapfill/styles_app.css',
+                    'version' => '1.00'
+                ),
+                'lang' => array(
+                    array('Gapfill question', 'pluginname')
+                )
+            )
+        ),
+    )
+);
+`
 
 Announcement of the new way of doing things.
 https://docs.moodle.org/dev/Mobile_support_for_plugins
