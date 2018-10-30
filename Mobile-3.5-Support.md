@@ -23,7 +23,7 @@ $addons = array(
                     'version' => '1.00'
                 ),
                 'lang' => array(
-                    array('YOURQTYPENAME question', 'pluginname')
+                    array('Question name', 'pluginname')
                 )
             )
         ),
