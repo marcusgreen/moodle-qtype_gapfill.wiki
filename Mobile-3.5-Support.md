@@ -4,26 +4,26 @@ The branch of the gapfill question type where I developed the mdl35 mobile code 
 Create a new file db/mobile.php
 ````defined('MOODLE_INTERNAL') || die();
 $addons = array(
-    "qtype_qtypename" => array(
+    "qtype_YOURQTYPENAME" => array(
         "handlers" => array( // Different places where the add-on will display content.
-            'qtypename' => array( // Handler unique name (can be anything).
+            'YOURQTYPENAME' => array( // Handler unique name (can be anything).
                 'displaydata' => array(
                     'title' => 'Qtype Name',
-                    'icon' => '/question/type/qtypename/pix/icon.gif',
+                    'icon' => '/question/type/YOURQTYPENAME/pix/icon.gif',
                     'class' => '',
                 ),
                 'delegate' => 'CoreQuestionDelegate', // Delegate (where to display the link to the add-on).
-                'method' => 'mobile_get_qtypename',
+                'method' => 'mobile_get_YOURQTYPENAME',
                 'offlinefunctions' => array(
-                    'mobile_get_qtypename' => array(),
-                    'mobile_get_qtypename' => array(),
+                    'mobile_get_YOURQTYPENAME' => array(),
+                    'mobile_get_YOURQTYPENAME' => array(),
                 ), // Function needs caching for offline.
                'styles' => array(
-                    'url' => '/question/type/qtypename/styles_app.css',
+                    'url' => '/question/type/YOURQTYPENAME/styles_app.css',
                     'version' => '1.00'
                 ),
                 'lang' => array(
-                    array('qtypename question', 'pluginname')
+                    array('YOURQTYPENAME question', 'pluginname')
                 )
             )
         ),
