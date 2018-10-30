@@ -30,7 +30,18 @@ $addons = array(
     )
 );
 ````
-
+Your question type will need an html template file that controls how it is displayed at runtime. This is the template from the core shortanswer question type and gives an idea of some of the options.
+````
+<section ion-list *ngIf="question.text || question.text === ''">
+    <ion-item text-wrap>
+        <p><core-format-text [component]="component" [componentId]="componentId" [text]="question.text"></core-format-text></p>
+    </ion-item>
+    <ion-input padding-left type="text" placeholder="{{ 'core.question.answer' | translate }}" 
+    [attr.name]="question.input.name" [value]="question.input.value" autocorrect="off" 
+    [disabled]="question.input.readOnly" [ngClass]="[question.input.correctClass]">
+    </ion-input>
+</section>
+````
 Announcement of the new way of doing things.
 https://docs.moodle.org/dev/Mobile_support_for_plugins
 
