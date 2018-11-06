@@ -106,8 +106,6 @@ var result = {
 result;
 ````
 
-https://github.com/marcusgreen/moodle-qtype_gapfill/tree/gapfill_35_mobile
-
 Testing link
 https://mobileapp.moodledemo.net/
 
