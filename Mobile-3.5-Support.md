@@ -16,7 +16,7 @@ $addons = array(
                 'displaydata' => array(
                     'title' => 'Qtype Name',
                     'icon' => '/question/type/YOURQTYPENAME/pix/icon.gif',
-                    'class' => '',
+                    'class' => '', //What does this do?
                 ),
                 'delegate' => 'CoreQuestionDelegate', // Delegate (where to display the link to the add-on).
                 'method' => 'mobile_get_YOURQTYPENAME',
