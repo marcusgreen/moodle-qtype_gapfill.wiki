@@ -38,7 +38,7 @@ $addons = array(
 ````
 Your question type will need an html template file that controls how it is displayed at runtime. This is the template from the core shortanswer question type and gives an idea of some of the options.
 
-In the folder mobile create a file named addon-qtype-YOURQTYPENAME.html
+Create a file named mobile/addon-qtype-YOURQTYPENAME.html
 
 ````
 <section ion-list *ngIf="question.text || question.text === ''">
