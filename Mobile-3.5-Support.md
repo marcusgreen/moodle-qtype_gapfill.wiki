@@ -52,9 +52,7 @@ Create a file named mobile/addon-qtype-YOURQTYPENAME.html
 </section>
 ````
 
-
 https://github.com/marcusgreen/moodle-qtype_gapfill/tree/gapfill_35_mobile
-This code is being merged with the master branch prior to the next release to the moodle.org plugins database. The release version will probably be 1.973.
 
 Testing link
 https://mobileapp.moodledemo.net/
