@@ -1,3 +1,6 @@
+Announcement of the new way of doing things.
+https://docs.moodle.org/dev/Mobile_support_for_plugins
+
 The branch of the gapfill question type where I developed the mdl35 mobile code for the app
 (with huge amounts of help from Dani Palou from Moodle HQ).
 
@@ -42,8 +45,7 @@ Your question type will need an html template file that controls how it is displ
     </ion-input>
 </section>
 ````
-Announcement of the new way of doing things.
-https://docs.moodle.org/dev/Mobile_support_for_plugins
+
 
 https://github.com/marcusgreen/moodle-qtype_gapfill/tree/gapfill_35_mobile
 This code is being merged with the master branch prior to the next release to the moodle.org plugins database. The release version will probably be 1.973.
