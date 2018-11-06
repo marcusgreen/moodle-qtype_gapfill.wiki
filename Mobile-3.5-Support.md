@@ -22,7 +22,6 @@ $addons = array(
                 'method' => 'mobile_get_YOURQTYPENAME',
                 'offlinefunctions' => array(
                     'mobile_get_YOURQTYPENAME' => array(),
-                    'mobile_get_YOURQTYPENAME' => array(),
                 ), // Function needs caching for offline.
                'styles' => array(
                     'url' => '/question/type/YOURQTYPENAME/styles_app.css',
