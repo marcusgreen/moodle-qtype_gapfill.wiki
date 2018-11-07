@@ -106,7 +106,16 @@ result;
 ````
 
 Testing link
+
+It is possible to access your plugin with Google chrome launched with a specific command line. This command line disables the standard browser security features.
+<code>
+./"Google Chrome Canary" --allow-file-access-from-files --disable-web-security --user-data-dir  --allow-running-insecure-content
+</code>
+Change the bit that reads "Google Chrome Canary" to match the executable on your system.
+
 https://mobileapp.moodledemo.net/
+
+
 
 ## Plugins that currently work with mdl35 mobile app
 
