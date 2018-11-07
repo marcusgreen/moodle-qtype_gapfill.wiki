@@ -117,6 +117,7 @@ Change the bit that reads "Google Chrome Canary" to match the executable on your
 
 https://mobileapp.moodledemo.net/
 
+Once your browser has accessed that website key in the url and credentials for your own website where you have installed your plugins and enabled mobile access. Once you have accessed the site you can fire up the chrome debugger and step through your code. 
 
 
 ## Plugins that currently work with mdl35 mobile app
