@@ -2,7 +2,9 @@ Announcement of the new way of doing things.
 https://docs.moodle.org/dev/Mobile_support_for_plugins
 
 Support for the Moodle Mobile App v3.5 was added to Gapfill 1.973. 
-This was done with huge amounts of help from Dani Palou from Moodle HQ who repeatedly responded to my questions in great detail. Mobile support means that if your site is enabled for the App and you have the plugin installed it will work seamlessly in the same way that question type plugins work in the core app.  These notes describe how to update an existing question type. If you are creating a new question type 'from scratch' see this template
+This was done with huge amounts of help from Dani Palou from Moodle HQ who repeatedly responded to my questions in great detail. Mobile support means that if your site is enabled for the App and you have the plugin installed it will work seamlessly in the same way that question type plugins work in the core app.  These notes describe how to update an existing question type. Most of the code with question types for mobile is in Javascript so you need to comfortable with that language and its tools such as the browser based debugger. I have yet to configure an IDE to launch a javascript debugger but would be interested to hear from anyone who has.
+
+If you are creating a new question type 'from scratch' see this template
 
 https://github.com/marcusgreen/moodle-qtype_TEMPLATE
 
