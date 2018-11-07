@@ -119,6 +119,7 @@ https://mobileapp.moodledemo.net/
 
 ### Some other links for mobile dev
 
+This is the source of the Mobile app and can be useful for looking up how core plugins are implemented.
 https://github.com/moodlehq/moodlemobile2/tree/v3.5.0
 
 https://docs.moodle.org/dev/Mobile_support_for_plugins
