@@ -133,6 +133,10 @@ Once your browser has accessed that website key in the url and credentials for y
 
 ### Some other links for mobile dev
 
+List of plugins that support the mobile app.
+
+https://moodle.org/plugins/browse.php?list=award&id=6
+
 This is the source of the Mobile app and can be useful for looking up how core plugins are implemented.
 https://github.com/moodlehq/moodlemobile2/tree/v3.5.0
 
