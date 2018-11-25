@@ -133,7 +133,7 @@ I gave a presentation on modifying question types for the Mobile App at the Nove
 
 https://moodle.zoom.us/recording/play/mtX7qcu_G9HnEIxfEuxjMVCX7PmZqAG7128XnAWUkLfvVLusBS07tIyJ5U-pv1Sm?continueMode=true
 
-and the associated slide show here.
+The associated slide show is here.
 https://docs.google.com/presentation/d/1jUyfULul_g6hh_3s-wISXIVphv_RKqgpHuxMHZ0F800/edit#slide=id.p
 
 
@@ -160,7 +160,6 @@ https://docs.moodle.org/dev/Mobile_support_for_plugins
 Two plugins that have been modified to support the 3.5 mobile app are
 
 https://docs.moodle.org/dev/Setting_up_your_development_environment_for_Moodle_Mobile_2
-
 
 
 https://docs.moodle.org/dev/index.php?title=Mobile_support_for_plugins&oldid=54590
