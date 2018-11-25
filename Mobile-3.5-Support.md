@@ -15,6 +15,18 @@ The files that need to be modified/added are
 * mobile/addon-qtype-YOURQTYPENAME.html
 * styles_app.css
 
+### Presentation
+
+I gave a presentation on modifying question types for the Mobile App at the Novermber 2018 developers meeting. You can find a recording of this here
+
+https://moodle.zoom.us/recording/play/mtX7qcu_G9HnEIxfEuxjMVCX7PmZqAG7128XnAWUkLfvVLusBS07tIyJ5U-pv1Sm?continueMode=true
+
+The associated slide show is here.
+https://docs.google.com/presentation/d/1jUyfULul_g6hh_3s-wISXIVphv_RKqgpHuxMHZ0F800/edit#slide=id.p
+
+### Steps
+
+
 The steps to do it are 
 
 Create a new file db/mobile.php
@@ -128,17 +140,6 @@ Change the bit that reads "Google Chrome Canary" to match the executable on your
 https://mobileapp.moodledemo.net/
 
 Once your browser has accessed that website key in the url and credentials for your own website where you have installed your plugins and enabled mobile access. Once you have accessed the site you can fire up the chrome debugger and step through your code. 
-
-### Presentation
-
-
-I gave a presentation on modifying question types for the Mobile App at the Novermber 2018 developers meeting. You can find a recording of this here
-
-https://moodle.zoom.us/recording/play/mtX7qcu_G9HnEIxfEuxjMVCX7PmZqAG7128XnAWUkLfvVLusBS07tIyJ5U-pv1Sm?continueMode=true
-
-The associated slide show is here.
-https://docs.google.com/presentation/d/1jUyfULul_g6hh_3s-wISXIVphv_RKqgpHuxMHZ0F800/edit#slide=id.p
-
 
 ## Plugins that currently work with mdl35 mobile app
 
