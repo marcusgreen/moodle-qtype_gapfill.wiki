@@ -9,13 +9,13 @@ If you are creating a new question type 'from scratch' see this template
 https://github.com/marcusgreen/moodle-qtype_TEMPLATE
 
 The files that need to be modified/added are 
-<code>
+````
 db/mobile.php
 classes/output/mobile.php
 javascript/mobile.js
 mobile/addon-qtype-YOURQTYPENAME.html
 styles_app.css
-</code>
+````
 
 The steps to do it are 
 
