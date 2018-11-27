@@ -150,7 +150,7 @@ result;
 * https://github.com/danmarsden/moodle-mod_attendance/tree/master
 * https://github.com/jleyva/moodle-mod_certificate/tree/MOBILE-2363
 * https://github.com/markn86/moodle-mod_customcert
-
+* https://github.com/Beedell/moodle-qtype_oumultiresponse
 
 
 ### Some other links for mobile dev
@@ -164,8 +164,7 @@ https://github.com/moodlehq/moodlemobile2/tree/v3.5.0
 
 https://docs.moodle.org/dev/Mobile_support_for_plugins
 
-Two plugins that have been modified to support the 3.5 mobile app are
-
+How to set up your dev environment
 https://docs.moodle.org/dev/Setting_up_your_development_environment_for_Moodle_Mobile_2
 
 
