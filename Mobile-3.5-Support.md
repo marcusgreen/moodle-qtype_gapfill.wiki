@@ -15,7 +15,7 @@ The files that need to be modified/added are
 * mobile/addon-qtype-YOURQTYPENAME.html
 * styles_app.css
 
-Testing link
+### Testing link
 It is possible to test your plugin through this link
 https://mobileapp.moodledemo.net/
 
