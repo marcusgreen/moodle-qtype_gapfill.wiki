@@ -18,6 +18,7 @@ The files that need to be modified/added are
 ### Testing link
 It is possible to test your plugin through this link
 https://mobileapp.moodledemo.net/
+Provided your Moodle installation is on a publicly visible URL.
 
 That will effectively load up a complete implementation of the mobile App within your browser. However if you use standard Chrome it can throw security errors, e.g. when attempting to load your .css file. The error in the console will say something about ..bla bla blocked by CORS policy... To get around this you can load Chromium (the open source version of chrome) with a  special command line that disables the standard browser security features.
 
