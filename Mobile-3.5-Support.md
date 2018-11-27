@@ -15,6 +15,22 @@ The files that need to be modified/added are
 * mobile/addon-qtype-YOURQTYPENAME.html
 * styles_app.css
 
+Testing link
+It is possible to test your plugin through this link
+https://mobileapp.moodledemo.net/
+
+That will effectively load up a complete implementation of the mobile App within your browser. However if you use standard Chrome it can throw security errors, e.g. when attempting to load your .css file. The error in the console will say something about ..bla bla blocked by CORS policy... To get around this you can load Chromium (the open source version of chrome) with a  special command line that disables the standard browser security features.
+
+<code>
+./"Google Chrome Canary" --allow-file-access-from-files --disable-web-security --user-data-dir  --allow-running-insecure-content
+</code>
+If you find this works with standard Chrome please let me know.
+
+Change the bit that reads "Google Chrome Canary" to match the executable on your system.
+
+
+Once your browser has accessed that website key in the url and credentials for your own website where you have installed your plugins and enabled mobile access. Once you have accessed the site you can fire up the chrome debugger and step through your code. 
+
 ### Presentation
 
 I gave a presentation on modifying question types for the Mobile App at the Novermber 2018 developers meeting. You can find a recording of this here
@@ -126,20 +142,6 @@ var result = {
 };
 result;
 ````
-
-Testing link
-
-It is possible to access your plugin with Google chrome launched with a specific command line. This command line disables the standard browser security features.
-
-<code>
-./"Google Chrome Canary" --allow-file-access-from-files --disable-web-security --user-data-dir  --allow-running-insecure-content
-</code>
-
-Change the bit that reads "Google Chrome Canary" to match the executable on your system.
-
-https://mobileapp.moodledemo.net/
-
-Once your browser has accessed that website key in the url and credentials for your own website where you have installed your plugins and enabled mobile access. Once you have accessed the site you can fire up the chrome debugger and step through your code. 
 
 ## Plugins that currently work with mdl35 mobile app
 
