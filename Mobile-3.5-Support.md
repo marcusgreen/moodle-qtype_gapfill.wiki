@@ -1,3 +1,6 @@
+I work for Moodle Partner Titus Learning. Contact us if you require Moodle support hosting or consultancy.
+http://www.tituslearning.com
+
 Announcement of the new way of doing things.
 https://docs.moodle.org/dev/Mobile_support_for_plugins
 
