@@ -32,6 +32,19 @@ Change the bit that reads "Google Chrome Canary" to match the executable on your
 
 Once your browser has accessed that website key in the url and credentials for your own website where you have installed your plugins and enabled mobile access. Once you have accessed the site you can fire up the chrome debugger and step through your code. 
 
+### Common errors
+It is common when first developing to get the error
+This quiz can't be attempted in the app because it contains questions not supported' YOURQTYPENAME. (where YOURQTYPENAME, is the name of your question type).
+
+You should check the javascript console on start to see if you find "YOURQTYPENAME" in the log. You should be able to see if the qtype is being registered or not
+
+if it doesn't appear, then you should check this code:
+
+https://github.com/moodlehq/moodlemobile2/blob/v3.5.0/src/core/siteplugins/providers/helper.ts#L101
+
+you should debug both fetchSitePlugins and loadSitePlugins to check why is it failing
+
+
 ### Presentation
 
 I gave a presentation on modifying question types for the Mobile App at the Novermber 2018 developers meeting. You can find a recording of this here
