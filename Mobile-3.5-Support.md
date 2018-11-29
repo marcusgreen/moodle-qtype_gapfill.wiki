@@ -37,7 +37,7 @@ Once your browser has accessed that website key in the url and credentials for y
 
 ### Common errors
 It is common when first developing to get the error
-This quiz can't be attempted in the app because it contains questions not supported' YOURQTYPENAME. (where YOURQTYPENAME, is the name of your question type).
+````This quiz can't be attempted in the app because it contains questions not supported' YOURQTYPENAME. ```` (where YOURQTYPENAME, is the name of your question type).
 
 You should check the javascript console on start to see if you find "YOURQTYPENAME" in the log. You should be able to see if the qtype is being registered or not
 
