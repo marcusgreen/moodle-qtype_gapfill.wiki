@@ -8,7 +8,7 @@ My approach would be to add a new checkbox in the more options section of the qu
 Then modify the file dragdrop.js. When an option is clicked and dragged into a gap, the code would check if the gap contained the text of any existing draggables and if it did that draggable would be re-instated/made visible. Then the newly dropped draggable would be made invisible. This process would have to be implemented for the mobile app code as well. It would require at least one new behat test, but not necessarily require a phpunit test. The behat test would check that options disappear when dragged into a gap, that any existing fillings are re-instated as draggables if a new item is dropped and that the draggables are populated correctly if the users scrolls forward and backwards between questions in a quiz.
  
 ##  regex warning
-Most users will not use regular expressions. It might be a good idea to show a warning when saving with regular expressions to prevent accidental use.
+Most users will not use regular expressions. It might be a good idea to show a warning when saving with regular expressions to prevent accidental use. Ideally this would be a dialog that showed on save with a continue save/Cancel option.
 
 ##  disregard spaces/whitespace
 It might be good to have an option to disregard spaces so that with multi word answers accidentally adding spaces would not matter. This would be fairly easy to implement and I would do it by adding a new checkbox in the edit form, a new checkbox in settings.php (to allow it to be configured as a default), and a modification of the grading code so it discarded anything that was whitespace.
