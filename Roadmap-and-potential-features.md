@@ -11,7 +11,7 @@ Then modify the file dragdrop.js. When an option is clicked and dragged into a g
 Most users will not use regular expressions. It might be a good idea to show a warning when saving with regular expressions to prevent accidental use.
 
 ##  disregard spaces/whitespace
-It might be good to have an option to disregard spaces so that with multi word answers accidentally adding spaces would not matter.
+It might be good to have an option to disregard spaces so that with multi word answers accidentally adding spaces would not matter. This would be fairly easy to implement and I would do it by adding a new checkbox in the edit form, a new checkbox in settings.php (to allow it to be configured as a default), and a modification of the grading code so it discarded anything that was whitespace.
 
 ##  better quickimport
 
