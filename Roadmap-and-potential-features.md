@@ -6,6 +6,10 @@ It would be nice if when a draggable was dropped it was removed from the candida
 My approach would be to add a new checkbox in the more options section of the question editing form edit_gapfill_form.php called something like 'Single use draggables". This would require modification of the backup code to ensure that this setting was stored and restored in backups.
 
 Then modify the file dragdrop.js. When an option is clicked and dragged into a gap, the code would check if the gap contained the text of any existing draggables and if it did that draggable would be re-instated/made visible. Then the newly dropped draggable would be made invisible. This process would have to be implemented for the mobile app code as well. It would require at least one new behat test, but not necessarily require a phpunit test. The behat test would check that options disappear when dragged into a gap, that any existing fillings are re-instated as draggables if a new item is dropped and that the draggables are populated correctly if the users scrolls forward and backwards between questions in a quiz.
+
+##  per gap response specific feedback
+A setting that gave per gap feedback depending on what the response was. At the moment per-gap feedback only allows feedback based on if the response was correct or incorrect.
+
  
 ##  regex warning
 Most users will not use regular expressions. It might be a good idea to show a warning when saving with regular expressions to prevent accidental use. Ideally this would be a dialog that showed on save with a continue save/Cancel option.
