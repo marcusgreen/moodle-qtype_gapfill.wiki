@@ -11,8 +11,9 @@ Then modify the file dragdrop.js. When an option is clicked and dragged into a g
 A setting that gave per gap feedback depending on what the response was. At the moment per-gap feedback only allows feedback based on if the response was correct or incorrect.
 
  
-##  regex warning
-Most users will not use regular expressions. It might be a good idea to show a warning when saving with regular expressions to prevent accidental use. Ideally this would be a dialog that showed on save with a continue save/Cancel option.
+##  Content Validation
+
+Most users will not use regular expressions. If the regex checkbox is set (the default), it should check to see if any gaps contain regex characters. If so the form should show a warning and Continue save/Canel option. It might also be good to validate to ensure there is no hidden html bits in the boxes as this is almost never what is wanted.
 
 ##  disregard spaces/whitespace
 It might be good to have an option to disregard spaces so that with multi word answers accidentally adding spaces would not matter. This would be fairly easy to implement and I would do it by adding a new checkbox in the edit form, a new checkbox in settings.php (to allow it to be configured as a default), and a modification of the grading code so it discarded anything that was whitespace.
