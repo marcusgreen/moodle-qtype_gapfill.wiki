@@ -63,32 +63,43 @@ https://docs.google.com/presentation/d/1jUyfULul_g6hh_3s-wISXIVphv_RKqgpHuxMHZ0F
 The steps to do it are 
 
 Create a new file db/mobile.php
-````defined('MOODLE_INTERNAL') || die();
-$addons = array(
-    "qtype_YOURQTYPENAME" => array(
-        "handlers" => array( // Different places where the add-on will display content.
-            'YOURQTYPENAME' => array( // Handler unique name (can be anything).
-                'displaydata' => array(
-                    'title' => 'Qtype Name',
+````
+/**
+ * YOURQTYPENAME question type  capability definition
+ *
+ * @package    qtype_YOURQTYPENAME
+ * @copyright  20XX Author Name
+ * @license    http://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
+ */
+defined('MOODLE_INTERNAL') || die();
+
+global $CFG;
+$addons = [
+    "qtype_YOURQTYPENAME" => [
+        "handlers" => [ // Different places where the add-on will display content.
+            'YOURQTYPENAME' => [ // Handler unique name (can be anything).
+                'displaydata' => [
+                    'title' => 'YOURQTYPENAME question',
                     'icon' => '/question/type/YOURQTYPENAME/pix/icon.gif',
-                    'class' => '', //What does this do?
-                ),
+                    'class' => '',
+                ],
                 'delegate' => 'CoreQuestionDelegate', // Delegate (where to display the link to the add-on).
                 'method' => 'mobile_get_YOURQTYPENAME',
-                'offlinefunctions' => array(
-                    'mobile_get_YOURQTYPENAME' => array(),
-                ), // Function needs caching for offline.
-               'styles' => array(
-                    'url' => '/question/type/YOURQTYPENAME/styles_app.css',
+                'offlinefunctions' => [
+                    'mobile_get_YOURQTYPENAME' => [],
+                ], // Function needs caching for offline.
+                'styles' => [
+                    'url' => '/question/type/YOURQTYPENAME/mobile/styles_app.css',
                     'version' => '1.00'
-                ),
-                'lang' => array(
-                    array('Question name', 'pluginname')
-                )
-            )
-        ),
-    )
-);
+                ]
+            ]
+        ],
+        'lang' => [
+                    ['pluginname', 'qtype_YOURQTYPENAME'],
+        ],
+    ]
+];
+
 ````
 Your question type will need an html template file that controls how it is displayed at runtime. This is the template from the core shortanswer question type and gives an idea of some of the options.
 
