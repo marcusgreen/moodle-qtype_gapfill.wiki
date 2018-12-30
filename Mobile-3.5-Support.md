@@ -64,16 +64,6 @@ The steps to do it are
 
 Create a new file db/mobile.php
 ````
-/**
- * YOURQTYPENAME question type  capability definition
- *
- * @package    qtype_YOURQTYPENAME
- * @copyright  20XX Author Name
- * @license    http://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
- */
-defined('MOODLE_INTERNAL') || die();
-
-global $CFG;
 $addons = [
     "qtype_YOURQTYPENAME" => [
         "handlers" => [ // Different places where the add-on will display content.
