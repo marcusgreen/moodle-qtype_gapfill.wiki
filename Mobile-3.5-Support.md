@@ -92,6 +92,38 @@ $addons = [
     ]
 ];
 ````
+Create a new file classes/output/mobile.php
+````
+namespace qtype_YOURQTYPENAME\output;
+
+defined('MOODLE_INTERNAL') || die();
+
+class mobile {
+
+    /**
+     * Returns the YOURQTYPENAME quetion type for the quiz the mobile app.
+     *
+     * @return void
+     */
+    public static function mobile_get_YOURQTYPENAME() {
+        global $CFG;
+        $templatepath = $CFG->wwwroot . '/question/type/YOURQTYPENAME/mobile/addon-qtype-YOURQTYPENAME.html';
+        $template = file_get_contents($templatepath);
+        $jsfilepath = $CFG->wwwroot . '/question/type/YOURQTYPENAME/mobile/mobile.js';
+        $jscontent = file_get_contents($jsfilepath);
+        return [
+            'templates' => [
+                [
+                    'id' => 'main',
+                    'html' => $template
+                ]
+            ],
+            'javascript' => $jscontent
+        ];
+    }
+}
+
+````
 Your question type will need an html template file that controls how it is displayed at runtime. This is the template from the core shortanswer question type and gives an idea of some of the options.
 
 Create a file named mobile/addon-qtype-YOURQTYPENAME.html
