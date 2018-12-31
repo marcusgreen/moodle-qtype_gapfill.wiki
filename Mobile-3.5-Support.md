@@ -14,7 +14,7 @@ https://github.com/marcusgreen/moodle-qtype_TEMPLATE
 The files that need to be modified/added are 
 * db/mobile.php
 * classes/output/mobile.php
-* javascript/mobile.js
+* mobile/mobile.js
 * mobile/addon-qtype-YOURQTYPENAME.html
 * styles_app.css
 
