@@ -28,10 +28,6 @@ That will effectively load up a complete implementation of the mobile App within
 <code>
 '/Applications/Google Chrome Canary.app/Contents/MacOS/Google Chrome Canary' --allow-file-access-from-files --disable-web-security --user-data-dir --allow-running-insecure-content
 </code>
-If you find this works with standard Chrome please let me know.
-
-Change the bit that reads "Google Chrome Canary" to match the executable on your system.
-
 
 Once your browser has accessed that website key in the url and credentials for your own website where you have installed your plugins and enabled mobile access. Once you have accessed the site you can fire up the chrome debugger and step through your code. 
 
