@@ -1,3 +1,6 @@
+Most of this page is being moved to 
+https://docs.moodle.org/dev/Creating_mobile_question_types
+
 I work for Moodle Partner Titus Learning. Contact us if you require Moodle support hosting or consultancy.
 http://www.tituslearning.com
 
