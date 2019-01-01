@@ -23,10 +23,10 @@ It is possible to test your plugin through this link
 https://mobileapp.moodledemo.net/
 Provided your Moodle installation is on a publicly visible URL.
 
-That will effectively load up a complete implementation of the mobile App within your browser. However if you use standard Chrome it can throw security errors, e.g. when attempting to load your .css file. The error in the console will say something about ..bla bla blocked by CORS policy... To get around this you can load Chromium (the open source version of chrome) with a  special command line that disables the standard browser security features.
+That will effectively load up a complete implementation of the mobile App within your browser. However if you use standard Chrome it can throw security errors, e.g. when attempting to load your .css file. The error in the console will say something about ..bla bla blocked by CORS policy... To get around this you can load Chromium (the open source version of chrome) with a  special command line that disables the standard browser security features. On Mac OSX this takes the form
 
 <code>
-./"Google Chrome Canary" --allow-file-access-from-files --disable-web-security --user-data-dir  --allow-running-insecure-content
+'/Applications/Google Chrome Canary.app/Contents/MacOS/Google Chrome Canary' --allow-file-access-from-files --disable-web-security --user-data-dir --allow-running-insecure-content
 </code>
 If you find this works with standard Chrome please let me know.
 
