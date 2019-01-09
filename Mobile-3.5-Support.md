@@ -205,6 +205,7 @@ result;
 * https://github.com/danmarsden/moodle-mod_attendance/tree/master
 * https://github.com/jleyva/moodle-mod_certificate/tree/MOBILE-2363
 * https://github.com/markn86/moodle-mod_customcert
+* https://bitbucket.org/uonmoodle/moodle-mod_tutorialbooking/
 
 
 ### Some other links for mobile dev
