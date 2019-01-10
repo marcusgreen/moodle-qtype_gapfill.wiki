@@ -195,13 +195,11 @@ var result = {
 };
 result;
 ````
-
-List of plugins that support the mobile app.
+## List of plugins that support the mobile app.
 
 https://moodle.org/plugins/browse.php?list=award&id=6
 
-## Plugins that currently work with mdl35 mobile app but may not be in the plugins database.
-
+##  Plugins that support the app, plus some not in the plugins database
 * https://github.com/marcusgreen/moodle-qtype_wordselect
 * https://github.com/marcusgreen/moodle-qtype_gapfill
 * https://github.com/Beedell/moodle-qtype_oumultiresponse
