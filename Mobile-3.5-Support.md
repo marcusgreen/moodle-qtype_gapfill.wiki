@@ -196,7 +196,11 @@ var result = {
 result;
 ````
 
-## Plugins that currently work with mdl35 mobile app
+List of plugins that support the mobile app.
+
+https://moodle.org/plugins/browse.php?list=award&id=6
+
+## Plugins that currently work with mdl35 mobile app but may not be in the plugins database.
 
 * https://github.com/marcusgreen/moodle-qtype_wordselect
 * https://github.com/marcusgreen/moodle-qtype_gapfill
@@ -206,13 +210,11 @@ result;
 * https://github.com/jleyva/moodle-mod_certificate/tree/MOBILE-2363
 * https://github.com/markn86/moodle-mod_customcert
 * https://bitbucket.org/uonmoodle/moodle-mod_tutorialbooking/
+* https://github.com/moodleou/moodle-mod_forumng
 
 
 ### Some other links for mobile dev
 
-List of plugins that support the mobile app.
-
-https://moodle.org/plugins/browse.php?list=award&id=6
 
 This is the source of the Mobile app and can be useful for looking up how core plugins are implemented.
 https://github.com/moodlehq/moodlemobile2/tree/v3.5.0
