@@ -195,11 +195,11 @@ var result = {
 };
 result;
 ````
-## List of plugins that support the mobile app.
+## Supported plugins in the plugins Moodle.org database 
 
 https://moodle.org/plugins/browse.php?list=award&id=6
 
-##  Plugins that support the app, plus some not in the plugins database
+##  All supported plugins plus some not in the Moodle.org atabase
 * https://github.com/marcusgreen/moodle-qtype_wordselect
 * https://github.com/marcusgreen/moodle-qtype_gapfill
 * https://github.com/Beedell/moodle-qtype_oumultiresponse
