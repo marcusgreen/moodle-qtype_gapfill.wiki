@@ -203,6 +203,7 @@ https://moodle.org/plugins/browse.php?list=award&id=6
 * https://github.com/marcusgreen/moodle-qtype_wordselect
 * https://github.com/marcusgreen/moodle-qtype_gapfill
 * https://github.com/Beedell/moodle-qtype_oumultiresponse
+* https://github.com/rezeau/moodle-qtype_regexp
 * https://moodle.org/plugins/mod_choicegroup
 * https://github.com/danmarsden/moodle-mod_attendance/tree/master
 * https://github.com/jleyva/moodle-mod_certificate/tree/MOBILE-2363
