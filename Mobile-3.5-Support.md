@@ -210,6 +210,7 @@ https://moodle.org/plugins/browse.php?list=award&id=6
 * https://github.com/markn86/moodle-mod_customcert
 * https://bitbucket.org/uonmoodle/moodle-mod_tutorialbooking/
 * https://github.com/moodleou/moodle-mod_forumng
+* https://github.com/dvdcastro/moodle-mod_livepoll
 
 
 ### Some other links for mobile dev
