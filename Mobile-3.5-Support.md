@@ -19,7 +19,7 @@ The files that need to be modified/added are
 * classes/output/mobile.php
 * mobile/mobile.js
 * mobile/addon-qtype-YOURQTYPENAME.html
-* styles_app.css
+* mobile/styles_app.css
 
 ### Testing link
 It is possible to test your plugin through this link
