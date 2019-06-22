@@ -60,6 +60,9 @@ There is  pdf of a really good presentation given by Sam Marsshall of the Open U
 
 https://assets.moodlemoot.org/sites/91/20190423200836/5.-Moodle-Mobile-how-to-build-_-test-support-for-your-custom-module-Sam-Marshall-The-Open-University.pdf
 
+###  What students want from mobile
+https://assets.moodlemoot.org/sites/91/20190423201732/1.-Moodle-Mobile-at-the-OU-what-do-students-really-want-Davina-Beegoo-Price-The-Open-University.pdf
+
 ### Steps
 
 
