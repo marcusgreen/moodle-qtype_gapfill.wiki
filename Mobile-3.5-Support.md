@@ -56,6 +56,10 @@ https://moodle.zoom.us/recording/play/mtX7qcu_G9HnEIxfEuxjMVCX7PmZqAG7128XnAWUkL
 The associated slide show is here.
 https://docs.google.com/presentation/d/1jUyfULul_g6hh_3s-wISXIVphv_RKqgpHuxMHZ0F800/edit#slide=id.p
 
+There is  pdf of the presentation given by Sam Marsshall of the Open University about mobile development here
+
+https://assets.moodlemoot.org/sites/91/20190423200836/5.-Moodle-Mobile-how-to-build-_-test-support-for-your-custom-module-Sam-Marshall-The-Open-University.pdf
+
 ### Steps
 
 
