@@ -236,3 +236,4 @@ https://docs.moodle.org/dev/index.php?title=Mobile_support_for_plugins&oldid=545
 
 Another plugin with mobile support being developed.
 https://github.com/tigusigalpa/moodle-mod_questionnaire/tree/moodlemobile35
+https://github.com/PoetOS/moodle-mod_questionnaire/tree/MOODLE-MOBILE_35_BETA
