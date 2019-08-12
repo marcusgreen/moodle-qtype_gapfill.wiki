@@ -206,7 +206,7 @@ result;
 
 https://moodle.org/plugins/browse.php?list=award&id=6
 
-##  All supported plugins plus some not in the Moodle.org atabase
+##  All supported plugins plus some not in the Moodle.org database
 * https://github.com/marcusgreen/moodle-qtype_wordselect
 * https://github.com/marcusgreen/moodle-qtype_gapfill
 * https://github.com/Beedell/moodle-qtype_oumultiresponse
