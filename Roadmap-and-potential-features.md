@@ -1,6 +1,7 @@
 If there are any features that would be valuable to you consider approaching me about funding the work. If you don't have any funding ask me anyway.
 
 ##  No shuffle
+This would present the answer options in the same order they were entered.
 This would be relatively straightforward to implement in the form of a new checkbox labeled shuffle answer options (or similar) which would be checked by default. Updating the backup/restore to include it would probably take longer than the actual functionality. Probably a day and a half from start to deploying to moodle org database.
 
 
