@@ -1,5 +1,9 @@
 If there are any features that would be valuable to you consider approaching me about funding the work. If you don't have any funding ask me anyway.
 
+##  No shuffle
+This would be relatively straightforward to implement in the form of a new checkbox labeled shuffle answer options (or similar) which would be checked by default. Updating the backup/restore to include it would probably take longer than the actual functionality. Probably a day and a half from start to deploying to moodle org database.
+
+
 ##  Use once draggables
 It would be nice if when a draggable was dropped it was removed from the candidates. I did consider this early in the development but decided to prioritise other features. I have had at least two requests for this but I am unlikely to be able to work on it until around mid 2019 at the earliest unless I get funding to work on it as part of my day job for Titus Learning (http://www.tituslearning.com). I estimate the total time to complete at around 3 days. To quote from one person requesting this "and only allowing an answer to be used once would help students make sure they have placed all the items."
 
