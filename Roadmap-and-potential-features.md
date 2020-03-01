@@ -1,6 +1,6 @@
 If there are any features that would be valuable to you consider approaching me about funding the work. If you don't have any funding ask me anyway.
 
-##  No shuffle
+##  Smart editing checkboxes
 Only show appropriate settings when editing.
 When Dropdowns are being used the Regex and Gapsize settings makes no sense. Add to the current JS to toggle these off/disable when Dropdown is selected. Should be fairly easy. Maybe half a day. Came from this reported issue.
 https://github.com/marcusgreen/moodle-qtype_gapfill/issues/32
