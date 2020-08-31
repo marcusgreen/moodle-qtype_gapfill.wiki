@@ -46,7 +46,33 @@ input.droptarget.active {
         transform: scale(1.1);
 }
 .que.gapfill input.droptarget.dropped {
-        border-radius: 50%;
+       -webkit-transform: scale(1.1);
+        -ms-transform: scale(1.1);
+        transform: scale(1.1);
+}
+</style>
+</theme>
+<theme name="Underscore">
+<style>
+
+.que.gapfill input.droptarget{
+background:none;
+ border:none;
+  border-bottom: 1px dashed black;
+}
+.que.gapfill p{
+font-size:2em;
+}
+.que.gapfill input.typetext{
+background:none;
+ border:none;
+  border-bottom: 1px dashed black;
+}
+.que.gapfill input.typetext:focus{
+outline:none;
+background:none;
+ border:none;
+  border-bottom: 1px dashed black;
 }
 </style>
 </theme>
