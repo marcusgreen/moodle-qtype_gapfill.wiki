@@ -54,25 +54,18 @@ input.droptarget.active {
 </theme>
 <theme name="Underscore">
 <style>
+.que.gapfill input.typetext, .que.gapfill input.droptarget{
+background:none;
+ border:none;
+  border-bottom: 1px dashed black;
+}
 
-.que.gapfill input.droptarget{
-background:none;
- border:none;
-  border-bottom: 1px dashed black;
-}
-.que.gapfill p{
-font-size:2em;
-}
-.que.gapfill input.typetext{
-background:none;
- border:none;
-  border-bottom: 1px dashed black;
-}
-.que.gapfill input.typetext:focus{
-outline:none;
-background:none;
- border:none;
-  border-bottom: 1px dashed black;
+</style>
+</theme>
+<theme name="RightAlign">
+<style>
+.que.gapfill input.typetext, .que.gapfill input.droptarget{
+ text-align: right;
 }
 </style>
 </theme>
