@@ -11,9 +11,11 @@ This code retains backward compatibility with the Atto code and determines on th
 
 The following screenshots are from the tinyMCE branch
 
+<img width="944" height="464" alt="image" src="https://github.com/user-attachments/assets/c5546977-1922-49d5-8f49-35a7530c9143" />
+
+
 <img width="840" height="486" alt="image" src="https://github.com/user-attachments/assets/e7942b71-f94e-4889-9c5c-04e9d7aec42a" />
 
-<img width="944" height="464" alt="image" src="https://github.com/user-attachments/assets/c5546977-1922-49d5-8f49-35a7530c9143" />
 
 <img width="1001" height="803" alt="image" src="https://github.com/user-attachments/assets/5319362f-f731-4c46-8103-3dc7329a762e" />
 
