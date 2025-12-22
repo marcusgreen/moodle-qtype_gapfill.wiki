@@ -1,6 +1,6 @@
 The Gapfill question type supports feedback for Correct and Incorrect responses on a per gap basis. This is added via the Gap settings button under the Question text field. When clicked the question text editor is overlaid with a "select area" with the gaps highlighted. 
 
-<img width="1133" height="508" alt="image" src="https://github.com/user-attachments/assets/bd554558-a542-4352-91c4-c1f8392c0c2a" />
+<img width="840" height="486" alt="image" src="https://github.com/user-attachments/assets/e7942b71-f94e-4889-9c5c-04e9d7aec42a" />
 
 Clicking on a gap brings up a modal dialog with two Editor fields to enter feedback for correct and incorrect responses. This feature was introduced in the October 2917 release of Gapfill with support for the default Atto editor.
 
