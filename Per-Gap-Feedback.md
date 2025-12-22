@@ -10,3 +10,8 @@ In December 2027 a branch has been created to add support for the now default ti
 https://github.com/marcusgreen/moodle-qtype_gapfill/tree/tiny_gapfeedback
 
 This code retains backward compatibility with the Atto code and determines on the server side which editor is being used. The code for tinyMCE is designed to appear as similar as possible to the Atto code. Support for Atto will be removed in a future version of Gapfill along with legacy JQuery code.
+
+The following screenshots are from the tinyMCE branch
+
+<img width="944" height="464" alt="image" src="https://github.com/user-attachments/assets/c5546977-1922-49d5-8f49-35a7530c9143" />
+
